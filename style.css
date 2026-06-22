@@ -35,6 +35,14 @@ background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(90, 28, 49, 1)
 }
 .card:hover {
   transform: scale(1.01);
+  box-shadow: 1px 3px 5px 2px yellow;
+}
+.button1 button:hover{
+box-shadow: 1px 0.7px 3px 2px rgb(57, 57, 31);
+transform: rotate(360deg);
+transition: 4s;
+
+box-sizing: 18px;
 }
 
 
@@ -48,6 +56,12 @@ background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(90, 28, 49, 1)
     height: 28px;
     border-radius: 50%;
     margin-bottom: auto;
+    
+}
+.logo img:hover{
+    transform: scale(1.4);
+    
+
 }
 .header1{
     display: flex;
@@ -70,6 +84,7 @@ color: blue;
 .button1 button {
     padding: 8px 16px;
     border: none;
+    box-sizing: 20px;
     border-radius: 5px;
     cursor: pointer;
     background-color: yellow;
@@ -117,7 +132,15 @@ button:hover{
 padding: 8px;
 border-color:  yellow;
 background-color: #4A0707;
+border-radius:6px ;
 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.button2 button:hover{
+    transform: scale(1.2);
+    transition: 4s;
+    background-color: #140606;
+    border: 2px solid yellow;
+    box-shadow: 2px 3px 15px 5px yellow;
 }
 .button3 button{
    
@@ -127,12 +150,27 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     border: none;
     margin-right: 170px;
+    border: 2px rgb(159, 54, 54) solid;
+    border-radius:6px ;
     box-shadow: 0 2px 0 #117116;
 
 }
 .button3 button:active {
     transform: translateY(4px);
+   transition: 2s;
     box-shadow: 5px 10px 0 #2e7d32;
+    border: 2px black solid;
+    
+}
+.button3 button:hover{
+    transform: scale(1.2);
+    transition: 2s;
+     background-color: #140606;
+    color: white;
+      box-shadow: 2px 3px 15px 5px yellow;
+  
+
+
 }
 .button1 button {
     padding: 10px 20px;
